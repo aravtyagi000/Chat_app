@@ -18,6 +18,7 @@ import green_dot from './green_dot.png'
 import friend1 from './profile_richard.png'
 import friend2 from './profile_marco.png'
 import friend3 from "./profile_enrique.png"
+import defaultProfile from "./default.jpg"
 
 const assets = {
     avatar_icon,
@@ -39,7 +40,8 @@ const assets = {
     green_dot,
     friend1,
     friend2,
-    friend3
+    friend3,
+    defaultProfile
 }
 
 export default assets;
